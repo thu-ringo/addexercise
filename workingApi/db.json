@@ -1,0 +1,50 @@
+{
+  "products": [
+    {
+      "name": "Updated Name (AxiosAsync)",
+      "price": 1200,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24",
+      "price": 899
+    },
+    {
+      "id": "3",
+      "name": "MacBook Air M3",
+      "price": 1099
+    },
+    {
+      "id": "63fd",
+      "name": "Product 1772594117340",
+      "price": 458
+    },
+    {
+      "id": "2f41",
+      "name": "Async Product 1772594124072",
+      "price": 825
+    },
+    {
+      "id": "046d",
+      "name": "Axios Product 1772594127083",
+      "price": 275
+    },
+    {
+      "id": "e301",
+      "name": "Async Product 1772594325895",
+      "price": 161
+    },
+    {
+      "id": "ea27",
+      "name": "Product 1772594772746",
+      "price": 974
+    },
+    {
+      "id": "a85f",
+      "name": "Axios Product 1772594777761",
+      "price": 666
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
